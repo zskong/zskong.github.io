@@ -76,7 +76,7 @@
     "image": "assets/publication/25_PR.png",
     "description": "We propose a simple yet effective dual-space co-training strategy for large-scale multi-view clustering.",
     "links": {
-      "pdf": "",
+      "pdf": "https://ieeexplore.ieee.org/document/11793794",
       "code": ""
     }
   
