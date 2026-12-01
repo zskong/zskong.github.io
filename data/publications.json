@@ -66,6 +66,21 @@
 
   },
   {
+    "title": "ACE-MVC: Adaptive Capacity-Calibrated Expert Collaboration for Multi-View Clustering",
+    "authors": "Shuqin Wang, Xinlong Guan, Zisen Kong, Yigang Cen, Yongyong Chen<sup>#</sup>",
+    "venue": "IEEE Transactions on Circuits and Systems for Video Technology",
+    "year": "2026",
+    "type": "journal",
+    "ccf": "B",
+    "jcr": "Q1",
+    "image": "assets/publication/25_PR.png",
+    "description": "We propose a simple yet effective dual-space co-training strategy for large-scale multi-view clustering.",
+    "links": {
+      "pdf": "",
+      "code": ""
+    }
+  
+  {
     "title": "ProMA: Progressive Multi-scale Anchor Learning for Incremental Multi-View Clustering",
     "authors": "Bo Zhong, Zisen Kong, Pengyuan Li, Dongxia Chang<sup>#</sup>, Yiming Wang, Yao Zhao",
     "venue": "IEEE Transactions on Multimedia",
