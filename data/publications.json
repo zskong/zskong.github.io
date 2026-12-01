@@ -78,8 +78,7 @@
     "links": {
       "pdf": "",
       "code": ""
-    }
-  
+    },
   {
     "title": "ProMA: Progressive Multi-scale Anchor Learning for Incremental Multi-View Clustering",
     "authors": "Bo Zhong, Zisen Kong, Pengyuan Li, Dongxia Chang<sup>#</sup>, Yiming Wang, Yao Zhao",
